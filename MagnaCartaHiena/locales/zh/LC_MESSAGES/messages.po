@@ -1,0 +1,571 @@
+# Chinese translations for Magna Carta Hiena
+msgid ""
+msgstr ""
+"Project-Id-Version: Magna Carta Hiena 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Magna Carta Hiena Team\n"
+"Language-Team: Chinese\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Magna Carta Hiena"
+msgstr "Magna Carta Hiena"
+
+msgid "Flash Card Diagnostic Tool"
+msgstr "闪存卡诊断工具"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Detected Drives"
+msgstr "检测到的驱动器"
+
+msgid "No drives detected"
+msgstr "未检测到驱动器"
+
+msgid "Disk Information"
+msgstr "磁盘信息"
+
+msgid "Drive Letter"
+msgstr "驱动器盘符"
+
+msgid "Volume Label"
+msgstr "卷标"
+
+msgid "File System"
+msgstr "文件系统"
+
+msgid "Total Size"
+msgstr "总大小"
+
+msgid "Used Space"
+msgstr "已用空间"
+
+msgid "Free Space"
+msgstr "可用空间"
+
+msgid "Vendor"
+msgstr "制造商"
+
+msgid "Model"
+msgstr "型号"
+
+msgid "Serial Number"
+msgstr "序列号"
+
+msgid "USB VID/PID"
+msgstr "USB VID/PID"
+
+msgid "Controller"
+msgstr "控制器"
+
+msgid "Flash Type"
+msgstr "闪存类型"
+
+msgid "Speed Class"
+msgstr "速度等级"
+
+msgid "Disk Type"
+msgstr "磁盘类型"
+
+msgid "USB Flash Drive"
+msgstr "U盘"
+
+msgid "SD Card"
+msgstr "SD卡"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Info"
+msgstr "信息"
+
+msgid "Capacity Test"
+msgstr "容量测试"
+
+msgid "Benchmark"
+msgstr "基准测试"
+
+msgid "Error Scan"
+msgstr "错误扫描"
+
+msgid "Repair"
+msgstr "修复"
+
+msgid "Report"
+msgstr "报告"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Start Test"
+msgstr "开始测试"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Ready"
+msgstr "就绪"
+
+msgid "Test Complete"
+msgstr "测试完成"
+
+msgid "Error"
+msgstr "错误"
+
+msgid "Results"
+msgstr "结果"
+
+msgid "FAKE DRIVE DETECTED!"
+msgstr "检测到假驱动器!"
+
+msgid "Genuine Drive"
+msgstr "正版驱动器"
+
+msgid "Claimed"
+msgstr "声称容量"
+
+msgid "Real"
+msgstr "实际容量"
+
+msgid "Duration"
+msgstr "持续时间"
+
+msgid "Errors"
+msgstr "错误"
+
+msgid "Quick Test (10% of drive)"
+msgstr "快速测试(10%容量)"
+
+msgid "WARNING: This test will write to the drive. Backup important data first!"
+msgstr "警告:此测试将写入数据到驱动器。请先备份重要数据!"
+
+msgid "This test detects fake flash drives by writing and verifying data patterns across the entire drive."
+msgstr "此测试通过在整个驱动器上写入和验证数据模式来检测假闪存驱动器。"
+
+msgid "Start Benchmark"
+msgstr "开始基准测试"
+
+msgid "Complete"
+msgstr "完成"
+
+msgid "Sequential Read"
+msgstr "顺序读取"
+
+msgid "Sequential Write"
+msgstr "顺序写入"
+
+msgid "Random 4K Read"
+msgstr "随机4K读取"
+
+msgid "Random 4K Write"
+msgstr "随机4K写入"
+
+msgid "Score"
+msgstr "分数"
+
+msgid "Measure read and write speeds of your drive."
+msgstr "测量驱动器的读写速度。"
+
+msgid "Start Scan"
+msgstr "开始扫描"
+
+msgid "Read Test"
+msgstr "读取测试"
+
+msgid "Write & Read Test"
+msgstr "写入和读取测试"
+
+msgid "Quick Scan"
+msgstr "快速扫描"
+
+msgid "Errors Detected"
+msgstr "检测到错误"
+
+msgid "No Errors"
+msgstr "无错误"
+
+msgid "Sectors Scanned"
+msgstr "已扫描扇区"
+
+msgid "Bad Sectors"
+msgstr "坏扇区"
+
+msgid "Health"
+msgstr "健康状况"
+
+msgid "Scan the drive for bad sectors and read errors."
+msgstr "扫描驱动器查找坏扇区和读取错误。"
+
+msgid "Repair Tools"
+msgstr "修复工具"
+
+msgid "WARNING: These operations can cause data loss!"
+msgstr "警告:这些操作可能导致数据丢失!"
+
+msgid "Backup"
+msgstr "备份"
+
+msgid "Backup MBR"
+msgstr "备份MBR"
+
+msgid "Repair Operations"
+msgstr "修复操作"
+
+msgid "Zero Fill Drive"
+msgstr "零填充驱动器"
+
+msgid "Fix Capacity"
+msgstr "修复容量"
+
+msgid "Capacity in GB"
+msgstr "容量(GB)"
+
+msgid "Format"
+msgstr "格式化"
+
+msgid "Quick Format"
+msgstr "快速格式化"
+
+msgid "Theme"
+msgstr "主题"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Export as:"
+msgstr "导出为:"
+
+msgid "Run tests to generate a report"
+msgstr "运行测试以生成报告"
+
+msgid "Summary"
+msgstr "摘要"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Drive"
+msgstr "驱动器"
+
+msgid "Label"
+msgstr "标签"
+
+msgid "Size"
+msgstr "大小"
+
+msgid "Seq Read"
+msgstr "顺序读取"
+
+msgid "Seq Write"
+msgstr "顺序写入"
+
+msgid "Rand Read"
+msgstr "随机读取"
+
+msgid "Rand Write"
+msgstr "随机写入"
+
+msgid "Drive is genuine"
+msgstr "驱动器为正版"
+
+msgid "Export"
+msgstr "导出"
+
+msgid "Report exported successfully"
+msgstr "报告导出成功"
+
+msgid "Failed to export report"
+msgstr "报告导出失败"
+
+msgid "All files"
+msgstr "所有文件"
+
+msgid "Writing test patterns..."
+msgstr "正在写入测试模式..."
+
+msgid "Verifying data..."
+msgstr "正在验证数据..."
+
+msgid "Analyzing results..."
+msgstr "正在分析结果..."
+
+msgid "Writing block {current} of {total}"
+msgstr "正在写入块 {current}/{total}"
+
+msgid "Verifying block {current} of {total}"
+msgstr "正在验证块 {current}/{total}"
+
+msgid "Test stopped by user"
+msgstr "测试被用户停止"
+
+msgid "Scanning chunk {current} of {total}"
+msgstr "正在扫描块 {current}/{total}"
+
+msgid "Scan stopped by user"
+msgstr "扫描被用户停止"
+
+msgid "Scan complete"
+msgstr "扫描完成"
+
+msgid "Excellent"
+msgstr "优秀"
+
+msgid "Good"
+msgstr "良好"
+
+msgid "Average"
+msgstr "平均"
+
+msgid "Below Average"
+msgstr "低于平均"
+
+msgid "Poor"
+msgstr "较差"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "This will ERASE ALL DATA on {drive}. Continue?"
+msgstr "这将擦除 {drive} 上的所有数据。是否继续?"
+
+msgid "Please enter a valid capacity in GB"
+msgstr "请输入有效的GB容量"
+
+msgid "This will modify the partition table and ERASE ALL DATA. Continue?"
+msgstr "这将修改分区表并擦除所有数据。是否继续?"
+
+msgid "Format {drive} as {fs}? This will erase all data."
+msgstr "是否将 {drive} 格式化为 {fs}?这将擦除所有数据。"
+
+msgid "Operation completed successfully"
+msgstr "操作成功完成"
+
+msgid "Operation failed"
+msgstr "操作失败"
+
+msgid "MBR backed up to: {path}"
+msgstr "MBR已备份到: {path}"
+
+msgid "Failed to backup MBR: {error}"
+msgstr "备份MBR失败: {error}"
+
+msgid "CRC Error"
+msgstr "CRC错误"
+
+msgid "Errors detected"
+msgstr "检测到错误"
+
+msgid "WARNING: This drive has errors: {error}"
+msgstr "警告:此驱动器有错误: {error}"
+
+msgid "The test will try to work with it anyway."
+msgstr "测试仍将尝试使用它。"
+
+msgid "Select a drive to test"
+msgstr "选择要测试的驱动器"
+
+msgid "Ready to test {drive} ({size})"
+msgstr "准备测试 {drive} ({size})"
+
+msgid "Please select a drive first!"
+msgstr "请先选择一个驱动器!"
+
+msgid "Test stopped"
+msgstr "测试已停止"
+
+msgid "Test Failed"
+msgstr "测试失败"
+
+msgid "CRC Error Repair"
+msgstr "CRC错误修复"
+
+msgid "CRC (Cyclic Redundancy Check) errors indicate data corruption. This tool can help diagnose and repair the drive."
+msgstr "CRC(循环冗余校验)错误表示数据损坏。此工具可帮助诊断和修复驱动器。"
+
+msgid "Select a drive to diagnose"
+msgstr "选择要诊断的驱动器"
+
+msgid "Diagnosis"
+msgstr "诊断"
+
+msgid "No drive selected"
+msgstr "未选择驱动器"
+
+msgid "Repair Options"
+msgstr "修复选项"
+
+msgid "Run CHKDSK (Check Disk)"
+msgstr "运行CHKDSK(磁盘检查)"
+
+msgid "Fixes file system errors"
+msgstr "修复文件系统错误"
+
+msgid "Full Format (Erases All Data)"
+msgstr "完全格式化(擦除所有数据)"
+
+msgid "Complete disk erase and rebuild"
+msgstr "完全擦除并重建磁盘"
+
+msgid "Low Level Repair (Zero Fill)"
+msgstr "底层修复(零填充)"
+
+msgid "Last resort - writes zeros to all sectors"
+msgstr "最后手段-向所有扇区写入零"
+
+msgid "WARNING: CRC Error detected on {drive}"
+msgstr "警告:在 {drive} 上检测到CRC错误"
+
+msgid "Drive {drive} appears healthy"
+msgstr "驱动器 {drive} 看起来健康"
+
+msgid "DIAGNOSIS: Drive has CRC errors. This could be caused by:"
+msgstr "诊断:驱动器有CRC错误。可能由以下原因引起:"
+
+msgid "  - Corrupted file system"
+msgstr "  - 文件系统损坏"
+
+msgid "  - Bad sectors"
+msgstr "  - 坏扇区"
+
+msgid "  - Fake flash drive (false capacity)"
+msgstr "  - 假闪存驱动器(虚假容量)"
+
+msgid "  - Physical damage"
+msgstr "  - 物理损坏"
+
+msgid "STATUS: No CRC errors detected"
+msgstr "状态:未检测到CRC错误"
+
+msgid "Run CHKDSK on {drive}?"
+msgstr "是否在 {drive} 上运行CHKDSK?"
+
+msgid "This may take several minutes."
+msgstr "这可能需要几分钟。"
+
+msgid "Running CHKDSK..."
+msgstr "正在运行CHKDSK..."
+
+msgid "CHKDSK completed"
+msgstr "CHKDSK已完成"
+
+msgid "CHKDSK found errors"
+msgstr "CHKDSK发现错误"
+
+msgid "CHKDSK timed out"
+msgstr "CHKDSK超时"
+
+msgid "Running Full Format..."
+msgstr "正在运行完全格式化..."
+
+msgid "Format completed successfully"
+msgstr "格式化成功完成"
+
+msgid "Drive has been formatted. CRC errors should be fixed."
+msgstr "驱动器已格式化。CRC错误应该已修复。"
+
+msgid "You may need to reconnect the drive."
+msgstr "您可能需要重新连接驱动器。"
+
+msgid "Format failed. Try Low Level Repair."
+msgstr "格式化失败。尝试底层修复。"
+
+msgid "FULL FORMAT will ERASE ALL DATA on {drive}!"
+msgstr "完全格式化将擦除 {drive} 上的所有数据!"
+
+msgid "This cannot be undone!"
+msgstr "此操作无法撤销!"
+
+msgid "DANGER"
+msgstr "危险"
+
+msgid "ZERO FILL will COMPLETELY DESTROY ALL DATA on {drive}!"
+msgstr "零填充将完全销毁 {drive} 上的所有数据!"
+
+msgid "This writes zeros to every sector."
+msgstr "这会向每个扇区写入零。"
+
+msgid "ONLY use this as last resort!"
+msgstr "仅作为最后手段使用!"
+
+msgid "Are you REALLY sure?"
+msgstr "您真的确定吗?"
+
+msgid "Zero filling drive..."
+msgstr "正在零填充驱动器..."
+
+msgid "Zero filling: {done} / {total}"
+msgstr "零填充: {done}/{total}"
+
+msgid "Zero fill completed"
+msgstr "零填充完成"
+
+msgid "Drive has been zero-filled."
+msgstr "驱动器已零填充。"
+
+msgid "Now format the drive in Windows Explorer."
+msgstr "现在在Windows资源管理器中格式化驱动器。"
+
+msgid "Right-click the drive -> Format"
+msgstr "右键单击驱动器->格式化"
+
+msgid "Zero fill failed. The drive may be physically damaged."
+msgstr "零填充失败。驱动器可能已物理损坏。"
+
+msgid "SD Card Tools"
+msgstr "SD卡工具"
+
+msgid "For fake SD cards: create partition with real capacity only"
+msgstr "对于假SD卡:仅创建实际容量的分区"
+
+msgid "Lock Real Capacity"
+msgstr "锁定实际容量"
+
+msgid "Lock Capacity"
+msgstr "锁定容量"
+
+msgid "This will:\n1. ERASE ALL DATA on {drive}\n2. Create partition of {size} GB only\n\nThe fake sectors will be inaccessible.\nThis helps prevent data corruption.\n\nContinue?"
+msgstr "这将:\n1.擦除 {drive} 上的所有数据\n2.仅创建 {size} GB 的分区\n\n假扇区将不可访问。\n这有助于防止数据损坏。\n\n是否继续?"
+
+msgid "Capacity locked!"
+msgstr "容量已锁定!"
+
+msgid "SD card locked to real capacity!\n\n{message}\n\nThe fake sectors are now inaccessible.\nYour data will be safe from corruption."
+msgstr "SD卡已锁定到实际容量!\n\n{message}\n\n假扇区现在不可访问。\n您的数据将免受损坏。"
+
+msgid "Lock failed"
+msgstr "锁定失败"
+
+msgid "Firmware Flash"
+msgstr "固件刷写"
+
+msgid "Reprogram flash controller with correct capacity"
+msgstr "用正确容量重新编程闪存控制器"
+
+msgid "Flash Firmware"
+msgstr "刷写固件"
+
+msgid "MPTool Downloads"
+msgstr "MPTool下载"
+
+msgid "Download {tool} ({size} MB)?"
+msgstr "是否下载 {tool} ({size} MB)?"
+
+msgid "Downloading..."
+msgstr "正在下载..."
+
+msgid "Download complete!"
+msgstr "下载完成!"
+
+msgid "Download failed"
+msgstr "下载失败"
+
+msgid "{tool} is already downloaded.\n\nRun it now?"
+msgstr "{tool} 已下载。\n\n现在运行?"

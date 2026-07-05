@@ -1,0 +1,571 @@
+# Japanese translations for Magna Carta Hiena
+msgid ""
+msgstr ""
+"Project-Id-Version: Magna Carta Hiena 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Magna Carta Hiena Team\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Magna Carta Hiena"
+msgstr "Magna Carta Hiena"
+
+msgid "Flash Card Diagnostic Tool"
+msgstr "フラッシュカード診断ツール"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Detected Drives"
+msgstr "検出されたドライブ"
+
+msgid "No drives detected"
+msgstr "ドライブが検出されません"
+
+msgid "Disk Information"
+msgstr "ディスク情報"
+
+msgid "Drive Letter"
+msgstr "ドライブ文字"
+
+msgid "Volume Label"
+msgstr "ボリュームラベル"
+
+msgid "File System"
+msgstr "ファイルシステム"
+
+msgid "Total Size"
+msgstr "合計サイズ"
+
+msgid "Used Space"
+msgstr "使用領域"
+
+msgid "Free Space"
+msgstr "空き領域"
+
+msgid "Vendor"
+msgstr "ベンダー"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Serial Number"
+msgstr "シリアル番号"
+
+msgid "USB VID/PID"
+msgstr "USB VID/PID"
+
+msgid "Controller"
+msgstr "コントローラー"
+
+msgid "Flash Type"
+msgstr "フラッシュタイプ"
+
+msgid "Speed Class"
+msgstr "速度クラス"
+
+msgid "Disk Type"
+msgstr "ディスクタイプ"
+
+msgid "USB Flash Drive"
+msgstr "USBメモリ"
+
+msgid "SD Card"
+msgstr "SDカード"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Info"
+msgstr "情報"
+
+msgid "Capacity Test"
+msgstr "容量テスト"
+
+msgid "Benchmark"
+msgstr "ベンチマーク"
+
+msgid "Error Scan"
+msgstr "エラースキャン"
+
+msgid "Repair"
+msgstr "修復"
+
+msgid "Report"
+msgstr "レポート"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Start Test"
+msgstr "テスト開始"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Ready"
+msgstr "準備完了"
+
+msgid "Test Complete"
+msgstr "テスト完了"
+
+msgid "Error"
+msgstr "エラー"
+
+msgid "Results"
+msgstr "結果"
+
+msgid "FAKE DRIVE DETECTED!"
+msgstr "偽造ドライブが検出されました!"
+
+msgid "Genuine Drive"
+msgstr "正規ドライブ"
+
+msgid "Claimed"
+msgstr "表示容量"
+
+msgid "Real"
+msgstr "実際の容量"
+
+msgid "Duration"
+msgstr "所要時間"
+
+msgid "Errors"
+msgstr "エラー"
+
+msgid "Quick Test (10% of drive)"
+msgstr "クイックテスト(10%)"
+
+msgid "WARNING: This test will write to the drive. Backup important data first!"
+msgstr "警告:このテストはドライブに書き込みます。重要なデータをバックアップしてください!"
+
+msgid "This test detects fake flash drives by writing and verifying data patterns across the entire drive."
+msgstr "このテストは、ドライブ全体にデータパターンを書き込み、検証することで偽造フラッシュドライブを検出します。"
+
+msgid "Start Benchmark"
+msgstr "ベンチマーク開始"
+
+msgid "Complete"
+msgstr "完了"
+
+msgid "Sequential Read"
+msgstr "シーケンシャル読み取り"
+
+msgid "Sequential Write"
+msgstr "シーケンシャル書き込み"
+
+msgid "Random 4K Read"
+msgstr "ランダム4K読み取り"
+
+msgid "Random 4K Write"
+msgstr "ランダム4K書き込み"
+
+msgid "Score"
+msgstr "スコア"
+
+msgid "Measure read and write speeds of your drive."
+msgstr "ドライブの読み取りおよび書き込み速度を測定します。"
+
+msgid "Start Scan"
+msgstr "スキャン開始"
+
+msgid "Read Test"
+msgstr "読み取りテスト"
+
+msgid "Write & Read Test"
+msgstr "書き込み・読み取りテスト"
+
+msgid "Quick Scan"
+msgstr "クイックスキャン"
+
+msgid "Errors Detected"
+msgstr "エラーが検出されました"
+
+msgid "No Errors"
+msgstr "エラーなし"
+
+msgid "Sectors Scanned"
+msgstr "スキャン済みセクター"
+
+msgid "Bad Sectors"
+msgstr "不良セクター"
+
+msgid "Health"
+msgstr "ヘルス"
+
+msgid "Scan the drive for bad sectors and read errors."
+msgstr "ドライブの不良セクターと読み取りエラーをスキャンします。"
+
+msgid "Repair Tools"
+msgstr "修復ツール"
+
+msgid "WARNING: These operations can cause data loss!"
+msgstr "警告:これらの操作によりデータが失われる可能性があります!"
+
+msgid "Backup"
+msgstr "バックアップ"
+
+msgid "Backup MBR"
+msgstr "MBRバックアップ"
+
+msgid "Repair Operations"
+msgstr "修復操作"
+
+msgid "Zero Fill Drive"
+msgstr "ゼロフィル"
+
+msgid "Fix Capacity"
+msgstr "容量修正"
+
+msgid "Capacity in GB"
+msgstr "容量(GB)"
+
+msgid "Format"
+msgstr "フォーマット"
+
+msgid "Quick Format"
+msgstr "クイックフォーマット"
+
+msgid "Theme"
+msgstr "テーマ"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "About"
+msgstr "について"
+
+msgid "Export as:"
+msgstr "エクスポート形式:"
+
+msgid "Run tests to generate a report"
+msgstr "テストを実行してレポートを生成します"
+
+msgid "Summary"
+msgstr "概要"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Drive"
+msgstr "ドライブ"
+
+msgid "Label"
+msgstr "ラベル"
+
+msgid "Size"
+msgstr "サイズ"
+
+msgid "Seq Read"
+msgstr "連続読取"
+
+msgid "Seq Write"
+msgstr "連続書込"
+
+msgid "Rand Read"
+msgstr "ランダム読取"
+
+msgid "Rand Write"
+msgstr "ランダム書込"
+
+msgid "Drive is genuine"
+msgstr "正規のドライブです"
+
+msgid "Export"
+msgstr "エクスポート"
+
+msgid "Report exported successfully"
+msgstr "レポートのエクスポートが成功しました"
+
+msgid "Failed to export report"
+msgstr "レポートのエクスポートに失敗しました"
+
+msgid "All files"
+msgstr "すべてのファイル"
+
+msgid "Writing test patterns..."
+msgstr "テストパターンを書き込んでいます..."
+
+msgid "Verifying data..."
+msgstr "データを検証しています..."
+
+msgid "Analyzing results..."
+msgstr "結果を分析しています..."
+
+msgid "Writing block {current} of {total}"
+msgstr "ブロック {current}/{total} を書き込み中"
+
+msgid "Verifying block {current} of {total}"
+msgstr "ブロック {current}/{total} を検証中"
+
+msgid "Test stopped by user"
+msgstr "ユーザーによりテストが停止されました"
+
+msgid "Scanning chunk {current} of {total}"
+msgstr "ブロック {current}/{total} をスキャン中"
+
+msgid "Scan stopped by user"
+msgstr "ユーザーによりスキャンが停止されました"
+
+msgid "Scan complete"
+msgstr "スキャン完了"
+
+msgid "Excellent"
+msgstr "優秀"
+
+msgid "Good"
+msgstr "良好"
+
+msgid "Average"
+msgstr "平均"
+
+msgid "Below Average"
+msgstr "平均以下"
+
+msgid "Poor"
+msgstr "不良"
+
+msgid "Confirm"
+msgstr "確認"
+
+msgid "This will ERASE ALL DATA on {drive}. Continue?"
+msgstr "{drive} のすべてのデータを削除します。続行しますか?"
+
+msgid "Please enter a valid capacity in GB"
+msgstr "有効なGB容量を入力してください"
+
+msgid "This will modify the partition table and ERASE ALL DATA. Continue?"
+msgstr "パーティションテーブルを変更し、すべてのデータを削除します。続行しますか?"
+
+msgid "Format {drive} as {fs}? This will erase all data."
+msgstr "{drive} を {fs} でフォーマットしますか?すべてのデータが削除されます。"
+
+msgid "Operation completed successfully"
+msgstr "操作が正常に完了しました"
+
+msgid "Operation failed"
+msgstr "操作が失敗しました"
+
+msgid "MBR backed up to: {path}"
+msgstr "MBRが次の場所にバックアップされました: {path}"
+
+msgid "Failed to backup MBR: {error}"
+msgstr "MBRのバックアップに失敗しました: {error}"
+
+msgid "CRC Error"
+msgstr "CRCエラー"
+
+msgid "Errors detected"
+msgstr "エラーが検出されました"
+
+msgid "WARNING: This drive has errors: {error}"
+msgstr "警告:このドライブにはエラーがあります: {error}"
+
+msgid "The test will try to work with it anyway."
+msgstr "テストはとにかく動作を試みます。"
+
+msgid "Select a drive to test"
+msgstr "テストするドライブを選択してください"
+
+msgid "Ready to test {drive} ({size})"
+msgstr "{drive} ({size}) のテスト準備完了"
+
+msgid "Please select a drive first!"
+msgstr "まずドライブを選択してください!"
+
+msgid "Test stopped"
+msgstr "テストが停止されました"
+
+msgid "Test Failed"
+msgstr "テストが失敗しました"
+
+msgid "CRC Error Repair"
+msgstr "CRCエラー修復"
+
+msgid "CRC (Cyclic Redundancy Check) errors indicate data corruption. This tool can help diagnose and repair the drive."
+msgstr "CRC(巡回冗長検査)エラーはデータ破損を示します。このツールはドライブの診断と修復に役立ちます。"
+
+msgid "Select a drive to diagnose"
+msgstr "診断するドライブを選択してください"
+
+msgid "Diagnosis"
+msgstr "診断"
+
+msgid "No drive selected"
+msgstr "ドライブが選択されていません"
+
+msgid "Repair Options"
+msgstr "修復オプション"
+
+msgid "Run CHKDSK (Check Disk)"
+msgstr "CHKDSK(ディスクチェック)を実行"
+
+msgid "Fixes file system errors"
+msgstr "ファイルシステムエラーを修正"
+
+msgid "Full Format (Erases All Data)"
+msgstr "完全フォーマット(すべてのデータを削除)"
+
+msgid "Complete disk erase and rebuild"
+msgstr "ディスクの完全消去と再構築"
+
+msgid "Low Level Repair (Zero Fill)"
+msgstr "低レベル修復(ゼロフィル)"
+
+msgid "Last resort - writes zeros to all sectors"
+msgstr "最後の手段-すべてのセクターにゼロを書き込み"
+
+msgid "WARNING: CRC Error detected on {drive}"
+msgstr "警告:{drive} でCRCエラーが検出されました"
+
+msgid "Drive {drive} appears healthy"
+msgstr "ドライブ {drive} は正常なようです"
+
+msgid "DIAGNOSIS: Drive has CRC errors. This could be caused by:"
+msgstr "診断:ドライブにCRCエラーがあります。原因は次の可能性があります:"
+
+msgid "  - Corrupted file system"
+msgstr "  - ファイルシステムの破損"
+
+msgid "  - Bad sectors"
+msgstr "  - 不良セクター"
+
+msgid "  - Fake flash drive (false capacity)"
+msgstr "  - 偽造フラッシュドライブ(偽容量)"
+
+msgid "  - Physical damage"
+msgstr "  - 物理的損傷"
+
+msgid "STATUS: No CRC errors detected"
+msgstr "状態:CRCエラーは検出されませんでした"
+
+msgid "Run CHKDSK on {drive}?"
+msgstr "{drive} でCHKDSKを実行しますか?"
+
+msgid "This may take several minutes."
+msgstr "これには数分かかる場合があります。"
+
+msgid "Running CHKDSK..."
+msgstr "CHKDSKを実行中..."
+
+msgid "CHKDSK completed"
+msgstr "CHKDSKが完了しました"
+
+msgid "CHKDSK found errors"
+msgstr "CHKDSKがエラーを発見しました"
+
+msgid "CHKDSK timed out"
+msgstr "CHKDSKがタイムアウトしました"
+
+msgid "Running Full Format..."
+msgstr "完全フォーマットを実行中..."
+
+msgid "Format completed successfully"
+msgstr "フォーマットが正常に完了しました"
+
+msgid "Drive has been formatted. CRC errors should be fixed."
+msgstr "ドライブがフォーマットされました。CRCエラーは修正されているはずです。"
+
+msgid "You may need to reconnect the drive."
+msgstr "ドライブを再接続する必要があるかもしれません。"
+
+msgid "Format failed. Try Low Level Repair."
+msgstr "フォーマットに失敗しました。低レベル修復を試してください。"
+
+msgid "FULL FORMAT will ERASE ALL DATA on {drive}!"
+msgstr "完全フォーマットは {drive} のすべてのデータを削除します!"
+
+msgid "This cannot be undone!"
+msgstr "これは元に戻せません!"
+
+msgid "DANGER"
+msgstr "危険"
+
+msgid "ZERO FILL will COMPLETELY DESTROY ALL DATA on {drive}!"
+msgstr "ゼロフィルは {drive} のすべてのデータを完全に破壊します!"
+
+msgid "This writes zeros to every sector."
+msgstr "これはすべてのセクターにゼロを書き込みます。"
+
+msgid "ONLY use this as last resort!"
+msgstr "最後の手段としてのみ使用してください!"
+
+msgid "Are you REALLY sure?"
+msgstr "本当に実行しますか?"
+
+msgid "Zero filling drive..."
+msgstr "ドライブをゼロフィル中..."
+
+msgid "Zero filling: {done} / {total}"
+msgstr "ゼロフィル: {done}/{total}"
+
+msgid "Zero fill completed"
+msgstr "ゼロフィル完了"
+
+msgid "Drive has been zero-filled."
+msgstr "ドライブがゼロフィルされました。"
+
+msgid "Now format the drive in Windows Explorer."
+msgstr "Windowsエクスプローラーでドライブをフォーマットしてください。"
+
+msgid "Right-click the drive -> Format"
+msgstr "ドライブを右クリック->フォーマット"
+
+msgid "Zero fill failed. The drive may be physically damaged."
+msgstr "ゼロフィルに失敗しました。ドライブが物理的に損傷している可能性があります。"
+
+msgid "SD Card Tools"
+msgstr "SDカードツール"
+
+msgid "For fake SD cards: create partition with real capacity only"
+msgstr "偽造SDカードの場合:実際の容量のみのパーティションを作成"
+
+msgid "Lock Real Capacity"
+msgstr "実際の容量をロック"
+
+msgid "Lock Capacity"
+msgstr "容量をロック"
+
+msgid "This will:\n1. ERASE ALL DATA on {drive}\n2. Create partition of {size} GB only\n\nThe fake sectors will be inaccessible.\nThis helps prevent data corruption.\n\nContinue?"
+msgstr "これは次のことを行います:\n1.{drive} のすべてのデータを削除\n2.{size} GB のパーティションのみを作成\n\n偽造セクターはアクセスできなくなります。\nこれはデータ破損を防ぐのに役立ちます。\n\n続行しますか?"
+
+msgid "Capacity locked!"
+msgstr "容量がロックされました!"
+
+msgid "SD card locked to real capacity!\n\n{message}\n\nThe fake sectors are now inaccessible.\nYour data will be safe from corruption."
+msgstr "SDカードが実際の容量にロックされました!\n\n{message}\n\n偽造セクターはアクセスできなくなりました。\nデータは破損から保護されます。"
+
+msgid "Lock failed"
+msgstr "ロックに失敗しました"
+
+msgid "Firmware Flash"
+msgstr "ファームウェアフラッシュ"
+
+msgid "Reprogram flash controller with correct capacity"
+msgstr "正しい容量でフラッシュコントローラーを再プログラム"
+
+msgid "Flash Firmware"
+msgstr "ファームウェアフラッシュ"
+
+msgid "MPTool Downloads"
+msgstr "MPToolダウンロード"
+
+msgid "Download {tool} ({size} MB)?"
+msgstr "{tool} ({size} MB) をダウンロードしますか?"
+
+msgid "Downloading..."
+msgstr "ダウンロード中..."
+
+msgid "Download complete!"
+msgstr "ダウンロード完了!"
+
+msgid "Download failed"
+msgstr "ダウンロードに失敗しました"
+
+msgid "{tool} is already downloaded.\n\nRun it now?"
+msgstr "{tool} は既にダウンロードされています。\n\n今すぐ実行しますか?"

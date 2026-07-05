@@ -1,0 +1,74 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# ===== Virtual environments =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Testing / coverage =====
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+coverage.xml
+
+# ===== Tool caches =====
+.ruff_cache/
+.mypy_cache/
+
+# ===== IDE / editors =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ===== Logs (may contain machine name, paths, drive letters) =====
+*.log
+logs/*.log
+logs/*.log.*
+run_log.txt
+run_log_*.txt
+
+# ===== Keep log dir structure (app writes here) =====
+MagnaCartaHiena/logs/*
+!MagnaCartaHiena/logs/.gitkeep
+
+# ===== Downloaded MP tools (large binaries, fetched at runtime) =====
+MagnaCartaHiena/tools/*/
+!MagnaCartaHiena/tools/.gitkeep
+
+# ===== Compiled translations (generated at runtime from .po) =====
+*.mo
+
+# ===== Internal docs (not for public repo) =====
+AGENTS.md
+AGENTS*.md
+README_GITHUB.md
+
+# ===== Stray junk =====
+-p/
+
+# ===== Build outputs =====
+*.exe
+MagnaCartaHiena/build/
+MagnaCartaHiena/dist/

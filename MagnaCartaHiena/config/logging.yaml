@@ -1,0 +1,44 @@
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  standard:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+  
+  detailed:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(filename)s:%(lineno)d - %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: standard
+    stream: ext://sys.stdout
+  
+  file:
+    class: logging.handlers.RotatingFileHandler
+    level: DEBUG
+    formatter: detailed
+    filename: logs/magna_carta_hiena.log
+    maxBytes: 10485760
+    backupCount: 5
+    encoding: utf-8
+
+root:
+  level: DEBUG
+  handlers: [console, file]
+
+loggers:
+  src:
+    level: DEBUG
+    propagate: true
+  
+  src.core:
+    level: DEBUG
+    propagate: true
+  
+  src.gui:
+    level: INFO
+    propagate: true

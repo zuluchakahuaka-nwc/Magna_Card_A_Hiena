@@ -1,0 +1,571 @@
+# Korean translations for Magna Carta Hiena
+msgid ""
+msgstr ""
+"Project-Id-Version: Magna Carta Hiena 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Magna Carta Hiena Team\n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Magna Carta Hiena"
+msgstr "Magna Carta Hiena"
+
+msgid "Flash Card Diagnostic Tool"
+msgstr "플래시 카드 진단 도구"
+
+msgid "Refresh"
+msgstr "새로고침"
+
+msgid "Detected Drives"
+msgstr "감지된 드라이브"
+
+msgid "No drives detected"
+msgstr "감지된 드라이브 없음"
+
+msgid "Disk Information"
+msgstr "디스크 정보"
+
+msgid "Drive Letter"
+msgstr "드라이브 문자"
+
+msgid "Volume Label"
+msgstr "볼륨 레이블"
+
+msgid "File System"
+msgstr "파일 시스템"
+
+msgid "Total Size"
+msgstr "전체 크기"
+
+msgid "Used Space"
+msgstr "사용 공간"
+
+msgid "Free Space"
+msgstr "여유 공간"
+
+msgid "Vendor"
+msgstr "제조사"
+
+msgid "Model"
+msgstr "모델"
+
+msgid "Serial Number"
+msgstr "시리얼 번호"
+
+msgid "USB VID/PID"
+msgstr "USB VID/PID"
+
+msgid "Controller"
+msgstr "컨트롤러"
+
+msgid "Flash Type"
+msgstr "플래시 유형"
+
+msgid "Speed Class"
+msgstr "속도 등급"
+
+msgid "Disk Type"
+msgstr "디스크 유형"
+
+msgid "USB Flash Drive"
+msgstr "USB 플래시 드라이브"
+
+msgid "SD Card"
+msgstr "SD 카드"
+
+msgid "Unknown"
+msgstr "알 수 없음"
+
+msgid "Info"
+msgstr "정보"
+
+msgid "Capacity Test"
+msgstr "용량 테스트"
+
+msgid "Benchmark"
+msgstr "벤치마크"
+
+msgid "Error Scan"
+msgstr "오류 스캔"
+
+msgid "Repair"
+msgstr "수리"
+
+msgid "Report"
+msgstr "보고서"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Start Test"
+msgstr "테스트 시작"
+
+msgid "Stop"
+msgstr "중지"
+
+msgid "Ready"
+msgstr "준완료"
+
+msgid "Test Complete"
+msgstr "테스트 완료"
+
+msgid "Error"
+msgstr "오류"
+
+msgid "Results"
+msgstr "결과"
+
+msgid "FAKE DRIVE DETECTED!"
+msgstr "가짜 드라이브가 감지되었습니다!"
+
+msgid "Genuine Drive"
+msgstr "정품 드라이브"
+
+msgid "Claimed"
+msgstr "표시 용량"
+
+msgid "Real"
+msgstr "실제 용량"
+
+msgid "Duration"
+msgstr "소요 시간"
+
+msgid "Errors"
+msgstr "오류"
+
+msgid "Quick Test (10% of drive)"
+msgstr "빠른 테스트(10%)"
+
+msgid "WARNING: This test will write to the drive. Backup important data first!"
+msgstr "경고: 이 테스트는 드라이브에 데이터를 씁니다. 먼저 중요한 데이터를 백업하세요!"
+
+msgid "This test detects fake flash drives by writing and verifying data patterns across the entire drive."
+msgstr "이 테스트는 전체 드라이브에 데이터 패턴을 쓰고 확인하여 가짜 플래시 드라이브를 감지합니다."
+
+msgid "Start Benchmark"
+msgstr "벤치마크 시작"
+
+msgid "Complete"
+msgstr "완료"
+
+msgid "Sequential Read"
+msgstr "순차 읽기"
+
+msgid "Sequential Write"
+msgstr "순차 쓰기"
+
+msgid "Random 4K Read"
+msgstr "랜덤 4K 읽기"
+
+msgid "Random 4K Write"
+msgstr "랜덤 4K 쓰기"
+
+msgid "Score"
+msgstr "점수"
+
+msgid "Measure read and write speeds of your drive."
+msgstr "드라이브의 읽기 및 쓰기 속도를 측정합니다."
+
+msgid "Start Scan"
+msgstr "스캔 시작"
+
+msgid "Read Test"
+msgstr "읽기 테스트"
+
+msgid "Write & Read Test"
+msgstr "쓰기 및 읽기 테스트"
+
+msgid "Quick Scan"
+msgstr "빠른 스캔"
+
+msgid "Errors Detected"
+msgstr "오류 감지됨"
+
+msgid "No Errors"
+msgstr "오류 없음"
+
+msgid "Sectors Scanned"
+msgstr "검사된 섹터"
+
+msgid "Bad Sectors"
+msgstr "불량 섹터"
+
+msgid "Health"
+msgstr "상태"
+
+msgid "Scan the drive for bad sectors and read errors."
+msgstr "불량 섹터 및 읽기 오류에 대해 드라이브를 스캔합니다."
+
+msgid "Repair Tools"
+msgstr "수리 도구"
+
+msgid "WARNING: These operations can cause data loss!"
+msgstr "경고: 이러한 작업으로 인해 데이터가 손실될 수 있습니다!"
+
+msgid "Backup"
+msgstr "백업"
+
+msgid "Backup MBR"
+msgstr "MBR 백업"
+
+msgid "Repair Operations"
+msgstr "수리 작업"
+
+msgid "Zero Fill Drive"
+msgstr "제로 필 드라이브"
+
+msgid "Fix Capacity"
+msgstr "용량 수정"
+
+msgid "Capacity in GB"
+msgstr "용량(GB)"
+
+msgid "Format"
+msgstr "포맷"
+
+msgid "Quick Format"
+msgstr "빠른 포맷"
+
+msgid "Theme"
+msgstr "테마"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Export as:"
+msgstr "내보내기 형식:"
+
+msgid "Run tests to generate a report"
+msgstr "보고서를 생성하려면 테스트를 실행하세요"
+
+msgid "Summary"
+msgstr "요약"
+
+msgid "Date"
+msgstr "날짜"
+
+msgid "Drive"
+msgstr "드라이브"
+
+msgid "Label"
+msgstr "레이블"
+
+msgid "Size"
+msgstr "크기"
+
+msgid "Seq Read"
+msgstr "순차 읽기"
+
+msgid "Seq Write"
+msgstr "순차 쓰기"
+
+msgid "Rand Read"
+msgstr "랜덤 읽기"
+
+msgid "Rand Write"
+msgstr "랜덤 쓰기"
+
+msgid "Drive is genuine"
+msgstr "정품 드라이브입니다"
+
+msgid "Export"
+msgstr "내보내기"
+
+msgid "Report exported successfully"
+msgstr "보고서가 성공적으로 내보내졌습니다"
+
+msgid "Failed to export report"
+msgstr "보고서 내보내기 실패"
+
+msgid "All files"
+msgstr "모든 파일"
+
+msgid "Writing test patterns..."
+msgstr "테스트 패턴을 쓰는 중..."
+
+msgid "Verifying data..."
+msgstr "데이터를 확인하는 중..."
+
+msgid "Analyzing results..."
+msgstr "결과를 분석하는 중..."
+
+msgid "Writing block {current} of {total}"
+msgstr "블록 {current}/{total}을 쓰는 중"
+
+msgid "Verifying block {current} of {total}"
+msgstr "블록 {current}/{total}을 확인하는 중"
+
+msgid "Test stopped by user"
+msgstr "사용자가 테스트를 중지함"
+
+msgid "Scanning chunk {current} of {total}"
+msgstr "블록 {current}/{total}을 스캔하는 중"
+
+msgid "Scan stopped by user"
+msgstr "사용자가 스캔을 중지함"
+
+msgid "Scan complete"
+msgstr "스캔 완료"
+
+msgid "Excellent"
+msgstr "우수"
+
+msgid "Good"
+msgstr "좋음"
+
+msgid "Average"
+msgstr "보통"
+
+msgid "Below Average"
+msgstr "보통 미만"
+
+msgid "Poor"
+msgstr "나쁨"
+
+msgid "Confirm"
+msgstr "확인"
+
+msgid "This will ERASE ALL DATA on {drive}. Continue?"
+msgstr "이 작업은 {drive}의 모든 데이터를 삭제합니다. 계속하시겠습니까?"
+
+msgid "Please enter a valid capacity in GB"
+msgstr "유효한 GB 용량을 입력하세요"
+
+msgid "This will modify the partition table and ERASE ALL DATA. Continue?"
+msgstr "이 작업은 파티션 테이블을 수정하고 모든 데이터를 삭제합니다. 계속하시겠습니까?"
+
+msgid "Format {drive} as {fs}? This will erase all data."
+msgstr "{drive}를 {fs}(으)로 포맷하시겠습니까? 모든 데이터가 삭제됩니다."
+
+msgid "Operation completed successfully"
+msgstr "작업이 성공적으로 완료되었습니다"
+
+msgid "Operation failed"
+msgstr "작업 실패"
+
+msgid "MBR backed up to: {path}"
+msgstr "MBR이 {path}(으)로 백업됨"
+
+msgid "Failed to backup MBR: {error}"
+msgstr "MBR 백업 실패: {error}"
+
+msgid "CRC Error"
+msgstr "CRC 오류"
+
+msgid "Errors detected"
+msgstr "오류 감지됨"
+
+msgid "WARNING: This drive has errors: {error}"
+msgstr "경고: 이 드라이브에 오류가 있습니다: {error}"
+
+msgid "The test will try to work with it anyway."
+msgstr "테스트는 어쨌든 작동하려고 시도할 것입니다."
+
+msgid "Select a drive to test"
+msgstr "테스트할 드라이브를 선택하세요"
+
+msgid "Ready to test {drive} ({size})"
+msgstr "{drive}({size}) 테스트 준비 완료"
+
+msgid "Please select a drive first!"
+msgstr "먼저 드라이브를 선택하세요!"
+
+msgid "Test stopped"
+msgstr "테스트 중지됨"
+
+msgid "Test Failed"
+msgstr "테스트 실패"
+
+msgid "CRC Error Repair"
+msgstr "CRC 오류 수리"
+
+msgid "CRC (Cyclic Redundancy Check) errors indicate data corruption. This tool can help diagnose and repair the drive."
+msgstr "CRC(순환 중복 검사) 오류는 데이터 손상을 나타냅니다. 이 도구는 드라이브를 진단하고 수리하는 데 도움이 될 수 있습니다."
+
+msgid "Select a drive to diagnose"
+msgstr "진단할 드라이브를 선택하세요"
+
+msgid "Diagnosis"
+msgstr "진단"
+
+msgid "No drive selected"
+msgstr "선택된 드라이브 없음"
+
+msgid "Repair Options"
+msgstr "수리 옵션"
+
+msgid "Run CHKDSK (Check Disk)"
+msgstr "CHKDSK(디스크 검사) 실행"
+
+msgid "Fixes file system errors"
+msgstr "파일 시스템 오류 수정"
+
+msgid "Full Format (Erases All Data)"
+msgstr "전체 포맷(모든 데이터 삭제)"
+
+msgid "Complete disk erase and rebuild"
+msgstr "디스크 전체 삭제 및 재구축"
+
+msgid "Low Level Repair (Zero Fill)"
+msgstr "저수준 수리(제로 필)"
+
+msgid "Last resort - writes zeros to all sectors"
+msgstr "최후의 수단-모든 섹터에 0을 씁니다"
+
+msgid "WARNING: CRC Error detected on {drive}"
+msgstr "경고: {drive}에서 CRC 오류가 감지됨"
+
+msgid "Drive {drive} appears healthy"
+msgstr "드라이브 {drive}가 건전해 보입니다"
+
+msgid "DIAGNOSIS: Drive has CRC errors. This could be caused by:"
+msgstr "진단: 드라이브에 CRC 오류가 있습니다. 원인은 다음과 같습니다:"
+
+msgid "  - Corrupted file system"
+msgstr "  - 손상된 파일 시스템"
+
+msgid "  - Bad sectors"
+msgstr "  - 불량 섹터"
+
+msgid "  - Fake flash drive (false capacity)"
+msgstr "  - 가짜 플래시 드라이브(가짜 용량)"
+
+msgid "  - Physical damage"
+msgstr "  - 물리적 손상"
+
+msgid "STATUS: No CRC errors detected"
+msgstr "상태: CRC 오류가 감지되지 않음"
+
+msgid "Run CHKDSK on {drive}?"
+msgstr "{drive}에서 CHKDSK를 실행하시겠습니까?"
+
+msgid "This may take several minutes."
+msgstr "이 작업은 몇 분 정도 걸릴 수 있습니다."
+
+msgid "Running CHKDSK..."
+msgstr "CHKDSK 실행 중..."
+
+msgid "CHKDSK completed"
+msgstr "CHKDSK 완료됨"
+
+msgid "CHKDSK found errors"
+msgstr "CHKDSK가 오류를 발견함"
+
+msgid "CHKDSK timed out"
+msgstr "CHKDSK 시간 초과"
+
+msgid "Running Full Format..."
+msgstr "전체 포맷 실행 중..."
+
+msgid "Format completed successfully"
+msgstr "포맷이 성공적으로 완료됨"
+
+msgid "Drive has been formatted. CRC errors should be fixed."
+msgstr "드라이브가 포맷되었습니다. CRC 오류가 수정되어야 합니다."
+
+msgid "You may need to reconnect the drive."
+msgstr "드라이브를 다시 연결해야 할 수도 있습니다."
+
+msgid "Format failed. Try Low Level Repair."
+msgstr "포맷 실패. 저수준 수리를 시도하세요."
+
+msgid "FULL FORMAT will ERASE ALL DATA on {drive}!"
+msgstr "전체 포맷은 {drive}의 모든 데이터를 삭제합니다!"
+
+msgid "This cannot be undone!"
+msgstr "이 작업은 실행 취소할 수 없습니다!"
+
+msgid "DANGER"
+msgstr "위험"
+
+msgid "ZERO FILL will COMPLETELY DESTROY ALL DATA on {drive}!"
+msgstr "제로 필은 {drive}의 모든 데이터를 완전히 파괴합니다!"
+
+msgid "This writes zeros to every sector."
+msgstr "이 작업은 모든 섹터에 0을 씁니다."
+
+msgid "ONLY use this as last resort!"
+msgstr "최후의 수단으로만 사용하세요!"
+
+msgid "Are you REALLY sure?"
+msgstr "정말 실행하시겠습니까?"
+
+msgid "Zero filling drive..."
+msgstr "드라이브 제로 필 중..."
+
+msgid "Zero filling: {done} / {total}"
+msgstr "제로 필: {done}/{total}"
+
+msgid "Zero fill completed"
+msgstr "제로 필 완료"
+
+msgid "Drive has been zero-filled."
+msgstr "드라이브가 제로 필되었습니다."
+
+msgid "Now format the drive in Windows Explorer."
+msgstr "이제 Windows 탐색기에서 드라이브를 포맷하세요."
+
+msgid "Right-click the drive -> Format"
+msgstr "드라이브를 마우스 오른쪽 버튼으로 클릭 -> 포맷"
+
+msgid "Zero fill failed. The drive may be physically damaged."
+msgstr "제로 필 실패. 드라이브가 물리적으로 손상되었을 수 있습니다."
+
+msgid "SD Card Tools"
+msgstr "SD 카드 도구"
+
+msgid "For fake SD cards: create partition with real capacity only"
+msgstr "가짜 SD 카드의 경우: 실제 용량으로만 파티션 생성"
+
+msgid "Lock Real Capacity"
+msgstr "실제 용량 잠금"
+
+msgid "Lock Capacity"
+msgstr "용량 잠금"
+
+msgid "This will:\n1. ERASE ALL DATA on {drive}\n2. Create partition of {size} GB only\n\nThe fake sectors will be inaccessible.\nThis helps prevent data corruption.\n\nContinue?"
+msgstr "이 작업은:\n1. {drive}의 모든 데이터를 삭제합니다\n2. {size} GB의 파티션만 생성합니다\n\n가짜 섹터는 액세스할 수 없게 됩니다.\n이는 데이터 손상을 방지하는 데 도움이 됩니다.\n\n계속하시겠습니까?"
+
+msgid "Capacity locked!"
+msgstr "용량이 잠금되었습니다!"
+
+msgid "SD card locked to real capacity!\n\n{message}\n\nThe fake sectors are now inaccessible.\nYour data will be safe from corruption."
+msgstr "SD 카드가 실제 용량으로 잠금되었습니다!\n\n{message}\n\n가짜 섹터는 이제 액세스할 수 없습니다.\n데이터가 손상으로부터 안전할 것입니다."
+
+msgid "Lock failed"
+msgstr "잠금 실패"
+
+msgid "Firmware Flash"
+msgstr "펌웨어 플래시"
+
+msgid "Reprogram flash controller with correct capacity"
+msgstr "올바른 용량으로 플래시 컨트롤러 재프로그래밍"
+
+msgid "Flash Firmware"
+msgstr "펌웨어 플래시"
+
+msgid "MPTool Downloads"
+msgstr "MPTool 다운로드"
+
+msgid "Download {tool} ({size} MB)?"
+msgstr "{tool}({size} MB)을 다운로드하시겠습니까?"
+
+msgid "Downloading..."
+msgstr "다운로드 중..."
+
+msgid "Download complete!"
+msgstr "다운로드 완료!"
+
+msgid "Download failed"
+msgstr "다운로드 실패"
+
+msgid "{tool} is already downloaded.\n\nRun it now?"
+msgstr "{tool}이 이미 다운로드되었습니다.\n\n지금 실행하시겠습니까?"

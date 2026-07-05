@@ -1,0 +1,2 @@
+# Downloaded Mass Production (MP) tools are stored here at runtime.
+# They are gitignored because they are large third-party binaries.

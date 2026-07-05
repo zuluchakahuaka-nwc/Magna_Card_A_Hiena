@@ -1,0 +1,571 @@
+# German translations for Magna Carta Hiena
+msgid ""
+msgstr ""
+"Project-Id-Version: Magna Carta Hiena 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Magna Carta Hiena Team\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Magna Carta Hiena"
+msgstr "Magna Carta Hiena"
+
+msgid "Flash Card Diagnostic Tool"
+msgstr "Flash-Karten-Diagnose-Tool"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Detected Drives"
+msgstr "Erkannte Laufwerke"
+
+msgid "No drives detected"
+msgstr "Keine Laufwerke erkannt"
+
+msgid "Disk Information"
+msgstr "Festplatteninformationen"
+
+msgid "Drive Letter"
+msgstr "Laufwerksbuchstabe"
+
+msgid "Volume Label"
+msgstr "Volumenbezeichnung"
+
+msgid "File System"
+msgstr "Dateisystem"
+
+msgid "Total Size"
+msgstr "Gesamtgröße"
+
+msgid "Used Space"
+msgstr "Belegter Speicher"
+
+msgid "Free Space"
+msgstr "Freier Speicher"
+
+msgid "Vendor"
+msgstr "Hersteller"
+
+msgid "Model"
+msgstr "Modell"
+
+msgid "Serial Number"
+msgstr "Seriennummer"
+
+msgid "USB VID/PID"
+msgstr "USB VID/PID"
+
+msgid "Controller"
+msgstr "Controller"
+
+msgid "Flash Type"
+msgstr "Flash-Typ"
+
+msgid "Speed Class"
+msgstr "Geschwindigkeitsklasse"
+
+msgid "Disk Type"
+msgstr "Datenträgertyp"
+
+msgid "USB Flash Drive"
+msgstr "USB-Stick"
+
+msgid "SD Card"
+msgstr "SD-Karte"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Info"
+msgstr "Informationen"
+
+msgid "Capacity Test"
+msgstr "Kapazitätstest"
+
+msgid "Benchmark"
+msgstr "Leistungstest"
+
+msgid "Error Scan"
+msgstr "Fehler-Scan"
+
+msgid "Repair"
+msgstr "Reparatur"
+
+msgid "Report"
+msgstr "Bericht"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Start Test"
+msgstr "Test starten"
+
+msgid "Stop"
+msgstr "Stopp"
+
+msgid "Ready"
+msgstr "Bereit"
+
+msgid "Test Complete"
+msgstr "Test abgeschlossen"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Results"
+msgstr "Ergebnisse"
+
+msgid "FAKE DRIVE DETECTED!"
+msgstr "FAKES LAUFWERK ERKANNT!"
+
+msgid "Genuine Drive"
+msgstr "Echtes Laufwerk"
+
+msgid "Claimed"
+msgstr "Angegeben"
+
+msgid "Real"
+msgstr "Echt"
+
+msgid "Duration"
+msgstr "Dauer"
+
+msgid "Errors"
+msgstr "Fehler"
+
+msgid "Quick Test (10% of drive)"
+msgstr "Schnelltest (10% des Laufwerks)"
+
+msgid "WARNING: This test will write to the drive. Backup important data first!"
+msgstr "WARNUNG: Dieser Test schreibt auf das Laufwerk. Sichern Sie zuerst wichtige Daten!"
+
+msgid "This test detects fake flash drives by writing and verifying data patterns across the entire drive."
+msgstr "Dieser Test erkennt Fake-Flash-Laufwerke, indem er Datenmuster auf das gesamte Laufwerk schreibt und überprüft."
+
+msgid "Start Benchmark"
+msgstr "Leistungstest starten"
+
+msgid "Complete"
+msgstr "Abgeschlossen"
+
+msgid "Sequential Read"
+msgstr "Sequentielles Lesen"
+
+msgid "Sequential Write"
+msgstr "Sequentielles Schreiben"
+
+msgid "Random 4K Read"
+msgstr "Zufälliges 4K-Lesen"
+
+msgid "Random 4K Write"
+msgstr "Zufälliges 4K-Schreiben"
+
+msgid "Score"
+msgstr "Ergebnis"
+
+msgid "Measure read and write speeds of your drive."
+msgstr "Messen der Lese- und Schreibgeschwindigkeiten Ihres Laufwerks."
+
+msgid "Start Scan"
+msgstr "Scan starten"
+
+msgid "Read Test"
+msgstr "Lesetest"
+
+msgid "Write & Read Test"
+msgstr "Schreib- und Lesetest"
+
+msgid "Quick Scan"
+msgstr "Schneller Scan"
+
+msgid "Errors Detected"
+msgstr "Fehler erkannt"
+
+msgid "No Errors"
+msgstr "Keine Fehler"
+
+msgid "Sectors Scanned"
+msgstr "Sektoren gescannt"
+
+msgid "Bad Sectors"
+msgstr "Defekte Sektoren"
+
+msgid "Health"
+msgstr "Zustand"
+
+msgid "Scan the drive for bad sectors and read errors."
+msgstr "Scan des Laufwerks nach defekten Sektoren und Lesefehlern."
+
+msgid "Repair Tools"
+msgstr "Reparaturwerkzeuge"
+
+msgid "WARNING: These operations can cause data loss!"
+msgstr "WARNUNG: Diese Operationen können zu Datenverlust führen!"
+
+msgid "Backup"
+msgstr "Sicherung"
+
+msgid "Backup MBR"
+msgstr "MBR sichern"
+
+msgid "Repair Operations"
+msgstr "Reparaturoperationen"
+
+msgid "Zero Fill Drive"
+msgstr "Laufwerk nullen"
+
+msgid "Fix Capacity"
+msgstr "Kapazität korrigieren"
+
+msgid "Capacity in GB"
+msgstr "Kapazität in GB"
+
+msgid "Format"
+msgstr "Formatieren"
+
+msgid "Quick Format"
+msgstr "Schnelles Formatieren"
+
+msgid "Theme"
+msgstr "Design"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "About"
+msgstr "Über"
+
+msgid "Export as:"
+msgstr "Exportieren als:"
+
+msgid "Run tests to generate a report"
+msgstr "Tests ausführen, um einen Bericht zu erstellen"
+
+msgid "Summary"
+msgstr "Zusammenfassung"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Drive"
+msgstr "Laufwerk"
+
+msgid "Label"
+msgstr "Bezeichnung"
+
+msgid "Size"
+msgstr "Größe"
+
+msgid "Seq Read"
+msgstr "Sequ. Lesen"
+
+msgid "Seq Write"
+msgstr "Sequ. Schreiben"
+
+msgid "Rand Read"
+msgstr "Zuf. Lesen"
+
+msgid "Rand Write"
+msgstr "Zuf. Schreiben"
+
+msgid "Drive is genuine"
+msgstr "Laufwerk ist echt"
+
+msgid "Export"
+msgstr "Exportieren"
+
+msgid "Report exported successfully"
+msgstr "Bericht erfolgreich exportiert"
+
+msgid "Failed to export report"
+msgstr "Berichtsexport fehlgeschlagen"
+
+msgid "All files"
+msgstr "Alle Dateien"
+
+msgid "Writing test patterns..."
+msgstr "Schreibe Testmuster..."
+
+msgid "Verifying data..."
+msgstr "Überprüfe Daten..."
+
+msgid "Analyzing results..."
+msgstr "Analysiere Ergebnisse..."
+
+msgid "Writing block {current} of {total}"
+msgstr "Schreibe Block {current} von {total}"
+
+msgid "Verifying block {current} of {total}"
+msgstr "Überprüfe Block {current} von {total}"
+
+msgid "Test stopped by user"
+msgstr "Test durch Benutzer gestoppt"
+
+msgid "Scanning chunk {current} of {total}"
+msgstr "Scanne Block {current} von {total}"
+
+msgid "Scan stopped by user"
+msgstr "Scan durch Benutzer gestoppt"
+
+msgid "Scan complete"
+msgstr "Scan abgeschlossen"
+
+msgid "Excellent"
+msgstr "Ausgezeichnet"
+
+msgid "Good"
+msgstr "Gut"
+
+msgid "Average"
+msgstr "Durchschnittlich"
+
+msgid "Below Average"
+msgstr "Unter dem Durchschnitt"
+
+msgid "Poor"
+msgstr "Schlecht"
+
+msgid "Confirm"
+msgstr "Bestätigen"
+
+msgid "This will ERASE ALL DATA on {drive}. Continue?"
+msgstr "Dies wird ALLE DATEN auf {drive} LÖSCHEN. Fortfahren?"
+
+msgid "Please enter a valid capacity in GB"
+msgstr "Bitte geben Sie eine gültige Kapazität in GB ein"
+
+msgid "This will modify the partition table and ERASE ALL DATA. Continue?"
+msgstr "Dies wird die Partitionstabelle ändern und ALLE DATEN LÖSCHEN. Fortfahren?"
+
+msgid "Format {drive} as {fs}? This will erase all data."
+msgstr "{drive} als {fs} formatieren? Dies wird alle Daten löschen."
+
+msgid "Operation completed successfully"
+msgstr "Operation erfolgreich abgeschlossen"
+
+msgid "Operation failed"
+msgstr "Operation fehlgeschlagen"
+
+msgid "MBR backed up to: {path}"
+msgstr "MBR gesichert nach: {path}"
+
+msgid "Failed to backup MBR: {error}"
+msgstr "MBR-Sicherung fehlgeschlagen: {error}"
+
+msgid "CRC Error"
+msgstr "CRC-Fehler"
+
+msgid "Errors detected"
+msgstr "Fehler erkannt"
+
+msgid "WARNING: This drive has errors: {error}"
+msgstr "WARNUNG: Dieses Laufwerk hat Fehler: {error}"
+
+msgid "The test will try to work with it anyway."
+msgstr "Der Test wird versuchen, trotzdem damit zu arbeiten."
+
+msgid "Select a drive to test"
+msgstr "Laufwerk zum Testen auswählen"
+
+msgid "Ready to test {drive} ({size})"
+msgstr "Bereit zum Testen von {drive} ({size})"
+
+msgid "Please select a drive first!"
+msgstr "Bitte wählen Sie zuerst ein Laufwerk!"
+
+msgid "Test stopped"
+msgstr "Test gestoppt"
+
+msgid "Test Failed"
+msgstr "Test fehlgeschlagen"
+
+msgid "CRC Error Repair"
+msgstr "CRC-Fehlerbehebung"
+
+msgid "CRC (Cyclic Redundancy Check) errors indicate data corruption. This tool can help diagnose and repair the drive."
+msgstr "CRC-Fehler (zyklische Redundanzprüfung) weisen auf Datenbeschädigung hin. Dieses Tool kann bei der Diagnose und Reparatur des Laufwerks helfen."
+
+msgid "Select a drive to diagnose"
+msgstr "Laufwerk zur Diagnose auswählen"
+
+msgid "Diagnosis"
+msgstr "Diagnose"
+
+msgid "No drive selected"
+msgstr "Kein Laufwerk ausgewählt"
+
+msgid "Repair Options"
+msgstr "Reparaturoptionen"
+
+msgid "Run CHKDSK (Check Disk)"
+msgstr "CHKDSK (Festplattenprüfung) ausführen"
+
+msgid "Fixes file system errors"
+msgstr "Behebt Dateisystemfehler"
+
+msgid "Full Format (Erases All Data)"
+msgstr "Vollständiges Formatieren (löscht alle Daten)"
+
+msgid "Complete disk erase and rebuild"
+msgstr "Vollständiges Löschen und Neu erstellen des Laufwerks"
+
+msgid "Low Level Repair (Zero Fill)"
+msgstr "Low-Level-Reparatur (Nullen)"
+
+msgid "Last resort - writes zeros to all sectors"
+msgstr "Letztes Mittel - schreibt Nullen in alle Sektoren"
+
+msgid "WARNING: CRC Error detected on {drive}"
+msgstr "WARNUNG: CRC-Fehler auf {drive} erkannt"
+
+msgid "Drive {drive} appears healthy"
+msgstr "Laufwerk {drive} erscheint gesund"
+
+msgid "DIAGNOSIS: Drive has CRC errors. This could be caused by:"
+msgstr "DIAGNOSE: Laufwerk hat CRC-Fehler. Dies könnte verursacht sein durch:"
+
+msgid "  - Corrupted file system"
+msgstr "  - Beschädigtes Dateisystem"
+
+msgid "  - Bad sectors"
+msgstr "  - Defekte Sektoren"
+
+msgid "  - Fake flash drive (false capacity)"
+msgstr "  - Fake-Flash-Laufwerk (falsche Kapazität)"
+
+msgid "  - Physical damage"
+msgstr "  - Physische Beschädigung"
+
+msgid "STATUS: No CRC errors detected"
+msgstr "STATUS: Keine CRC-Fehler erkannt"
+
+msgid "Run CHKDSK on {drive}?"
+msgstr "CHKDSK auf {drive} ausführen?"
+
+msgid "This may take several minutes."
+msgstr "Dies kann mehrere Minuten dauern."
+
+msgid "Running CHKDSK..."
+msgstr "Führe CHKDSK aus..."
+
+msgid "CHKDSK completed"
+msgstr "CHKDSK abgeschlossen"
+
+msgid "CHKDSK found errors"
+msgstr "CHKDSK hat Fehler gefunden"
+
+msgid "CHKDSK timed out"
+msgstr "CHKDSK Zeitüberschreitung"
+
+msgid "Running Full Format..."
+msgstr "Führe vollständiges Formatieren aus..."
+
+msgid "Format completed successfully"
+msgstr "Formatieren erfolgreich abgeschlossen"
+
+msgid "Drive has been formatted. CRC errors should be fixed."
+msgstr "Laufwerk wurde formatiert. CRC-Fehler sollten behoben sein."
+
+msgid "You may need to reconnect the drive."
+msgstr "Möglicherwise müssen Sie das Laufwerk erneut anschließen."
+
+msgid "Format failed. Try Low Level Repair."
+msgstr "Formatieren fehlgeschlagen. Versuchen Sie Low-Level-Reparatur."
+
+msgid "FULL FORMAT will ERASE ALL DATA on {drive}!"
+msgstr "VOLLSTÄNDIGES FORMATIEREN wird ALLE DATEN auf {drive} LÖSCHEN!"
+
+msgid "This cannot be undone!"
+msgstr "Dies kann nicht rückgängig gemacht werden!"
+
+msgid "DANGER"
+msgstr "GEFAHR"
+
+msgid "ZERO FILL will COMPLETELY DESTROY ALL DATA on {drive}!"
+msgstr "NULLFÜLLEN wird ALLE DATEN auf {drive} VOLLSTÄNDIG ZERSTÖREN!"
+
+msgid "This writes zeros to every sector."
+msgstr "Dies schreibt Nullen in jeden Sektor."
+
+msgid "ONLY use this as last resort!"
+msgstr "Nur als letztes Mittel verwenden!"
+
+msgid "Are you REALLY sure?"
+msgstr "Sind Sie WIRKLICH sicher?"
+
+msgid "Zero filling drive..."
+msgstr "Nullfülle Laufwerk..."
+
+msgid "Zero filling: {done} / {total}"
+msgstr "Nullfüllen: {done} / {total}"
+
+msgid "Zero fill completed"
+msgstr "Nullfüllen abgeschlossen"
+
+msgid "Drive has been zero-filled."
+msgstr "Laufwerk wurde nullgefüllt."
+
+msgid "Now format the drive in Windows Explorer."
+msgstr "Formatieren Sie jetzt das Laufwerk im Windows-Explorer."
+
+msgid "Right-click the drive -> Format"
+msgstr "Rechtsklick auf das Laufwerk -> Formatieren"
+
+msgid "Zero fill failed. The drive may be physically damaged."
+msgstr "Nullfüllen fehlgeschlagen. Das Laufwerk könnte physisch beschädigt sein."
+
+msgid "SD Card Tools"
+msgstr "SD-Karten-Tools"
+
+msgid "For fake SD cards: create partition with real capacity only"
+msgstr "Für Fake-SD-Karten: Partition nur mit echter Kapazität erstellen"
+
+msgid "Lock Real Capacity"
+msgstr "Echte Kapazität sperren"
+
+msgid "Lock Capacity"
+msgstr "Kapazität sperren"
+
+msgid "This will:\n1. ERASE ALL DATA on {drive}\n2. Create partition of {size} GB only\n\nThe fake sectors will be inaccessible.\nThis helps prevent data corruption.\n\nContinue?"
+msgstr "Dies wird:\n1. ALLE DATEN auf {drive} LÖSCHEN\n2. Partition von nur {size} GB erstellen\n\nDie gefälschten Sektoren werden unzugänglich.\nDies hilft, Datenbeschädigung zu verhindern.\n\nFortfahren?"
+
+msgid "Capacity locked!"
+msgstr "Kapazität gesperrt!"
+
+msgid "SD card locked to real capacity!\n\n{message}\n\nThe fake sectors are now inaccessible.\nYour data will be safe from corruption."
+msgstr "SD-Karte auf echte Kapazität gesperrt!\n\n{message}\n\nDie gefälschten Sektoren sind jetzt unzugänglich.\nIhre Daten sind vor Beschädigung geschützt."
+
+msgid "Lock failed"
+msgstr "Sperren fehlgeschlagen"
+
+msgid "Firmware Flash"
+msgstr "Firmware-Flash"
+
+msgid "Reprogram flash controller with correct capacity"
+msgstr "Flash-Controller mit korrekter Kapazität neu programmieren"
+
+msgid "Flash Firmware"
+msgstr "Firmware flashen"
+
+msgid "MPTool Downloads"
+msgstr "MPTool-Downloads"
+
+msgid "Download {tool} ({size} MB)?"
+msgstr "{tool} ({size} MB) herunterladen?"
+
+msgid "Downloading..."
+msgstr "Herunterladen..."
+
+msgid "Download complete!"
+msgstr "Download abgeschlossen!"
+
+msgid "Download failed"
+msgstr "Download fehlgeschlagen"
+
+msgid "{tool} is already downloaded.\n\nRun it now?"
+msgstr "{tool} wurde bereits heruntergeladen.\n\nJetzt ausführen?"

@@ -1,0 +1,577 @@
+# Russian translations for Magna Carta Hiena
+msgid ""
+msgstr ""
+"Project-Id-Version: Magna Carta Hiena 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"PO-Revision-Date: 2024-01-01 00:00+0000\n"
+"Last-Translator: Magna Carta Hiena Team\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Magna Carta Hiena"
+msgstr "Magna Carta Hiena"
+
+msgid "Flash Card Diagnostic Tool"
+msgstr "Инструмент диагностики флеш-карт"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Detected Drives"
+msgstr "Обнаруженные диски"
+
+msgid "No drives detected"
+msgstr "Диски не обнаружены"
+
+msgid "Disk Information"
+msgstr "Информация о диске"
+
+msgid "Drive Letter"
+msgstr "Буква диска"
+
+msgid "Volume Label"
+msgstr "Метка тома"
+
+msgid "File System"
+msgstr "Файловая система"
+
+msgid "Total Size"
+msgstr "Общий размер"
+
+msgid "Used Space"
+msgstr "Использовано"
+
+msgid "Free Space"
+msgstr "Свободно"
+
+msgid "Vendor"
+msgstr "Производитель"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "Serial Number"
+msgstr "Серийный номер"
+
+msgid "USB VID/PID"
+msgstr "USB VID/PID"
+
+msgid "Controller"
+msgstr "Контроллер"
+
+msgid "Flash Type"
+msgstr "Тип памяти"
+
+msgid "Speed Class"
+msgstr "Класс скорости"
+
+msgid "Disk Type"
+msgstr "Тип диска"
+
+msgid "USB Flash Drive"
+msgstr "USB флеш-накопитель"
+
+msgid "SD Card"
+msgstr "SD-карта"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Info"
+msgstr "Информация"
+
+msgid "Capacity Test"
+msgstr "Тест ёмкости"
+
+msgid "Benchmark"
+msgstr "Тест скорости"
+
+msgid "Error Scan"
+msgstr "Поиск ошибок"
+
+msgid "Repair"
+msgstr "Восстановление"
+
+msgid "Report"
+msgstr "Отчёт"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Start Test"
+msgstr "Начать тест"
+
+msgid "Stop"
+msgstr "Стоп"
+
+msgid "Ready"
+msgstr "Готово"
+
+msgid "Test Complete"
+msgstr "Тест завершён"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Results"
+msgstr "Результаты"
+
+msgid "FAKE DRIVE DETECTED!"
+msgstr "ОБНАРУЖЕНА ПОДДЕЛКА!"
+
+msgid "Genuine Drive"
+msgstr "Оригинальный накопитель"
+
+msgid "Claimed"
+msgstr "Заявлено"
+
+msgid "Real"
+msgstr "Реально"
+
+msgid "Duration"
+msgstr "Время"
+
+msgid "Errors"
+msgstr "Ошибки"
+
+msgid "Quick Test (10% of drive)"
+msgstr "Быстрый тест (10% диска)"
+
+msgid "WARNING: This test will write to the drive. Backup important data first!"
+msgstr "ВНИМАНИЕ: Тест записывает данные на диск. Сначала сделайте резервную копию!"
+
+msgid "This test detects fake flash drives by writing and verifying data patterns across the entire drive."
+msgstr "Этот тест обнаруживает поддельные флеш-накопители путём записи и проверки данных по всему диску."
+
+msgid "Start Benchmark"
+msgstr "Начать тест"
+
+msgid "Complete"
+msgstr "Завершено"
+
+msgid "Sequential Read"
+msgstr "Последовательное чтение"
+
+msgid "Sequential Write"
+msgstr "Последовательная запись"
+
+msgid "Random 4K Read"
+msgstr "Случайное 4K чтение"
+
+msgid "Random 4K Write"
+msgstr "Случайная 4K запись"
+
+msgid "Score"
+msgstr "Оценка"
+
+msgid "Measure read and write speeds of your drive."
+msgstr "Измерение скорости чтения и записи диска."
+
+msgid "Start Scan"
+msgstr "Начать сканирование"
+
+msgid "Read Test"
+msgstr "Тест чтения"
+
+msgid "Write & Read Test"
+msgstr "Тест записи и чтения"
+
+msgid "Quick Scan"
+msgstr "Быстрое сканирование"
+
+msgid "Errors Detected"
+msgstr "Обнаружены ошибки"
+
+msgid "No Errors"
+msgstr "Ошибок нет"
+
+msgid "Sectors Scanned"
+msgstr "Секторов проверено"
+
+msgid "Bad Sectors"
+msgstr "Повреждённых секторов"
+
+msgid "Health"
+msgstr "Здоровье"
+
+msgid "Scan the drive for bad sectors and read errors."
+msgstr "Поиск повреждённых секторов и ошибок чтения."
+
+msgid "Repair Tools"
+msgstr "Инструменты восстановления"
+
+msgid "WARNING: These operations can cause data loss!"
+msgstr "ВНИМАНИЕ: Эти операции могут привести к потере данных!"
+
+msgid "Backup"
+msgstr "Резервная копия"
+
+msgid "Backup MBR"
+msgstr "Резервная копия MBR"
+
+msgid "Repair Operations"
+msgstr "Операции восстановления"
+
+msgid "Zero Fill Drive"
+msgstr "Заполнить нулями"
+
+msgid "Fix Capacity"
+msgstr "Исправить ёмкость"
+
+msgid "Capacity in GB"
+msgstr "Ёмкость в ГБ"
+
+msgid "Format"
+msgstr "Форматирование"
+
+msgid "Quick Format"
+msgstr "Быстрое форматирование"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "Export as:"
+msgstr "Экспорт в:"
+
+msgid "Run tests to generate a report"
+msgstr "Выполните тесты для создания отчёта"
+
+msgid "Summary"
+msgstr "Сводка"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Drive"
+msgstr "Диск"
+
+msgid "Label"
+msgstr "Метка"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Seq Read"
+msgstr "Посл. чтение"
+
+msgid "Seq Write"
+msgstr "Посл. запись"
+
+msgid "Rand Read"
+msgstr "Случ. чтение"
+
+msgid "Rand Write"
+msgstr "Случ. запись"
+
+msgid "Drive is genuine"
+msgstr "Накопитель оригинальный"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Report exported successfully"
+msgstr "Отчёт успешно экспортирован"
+
+msgid "Failed to export report"
+msgstr "Не удалось экспортировать отчёт"
+
+msgid "All files"
+msgstr "Все файлы"
+
+msgid "Writing test patterns..."
+msgstr "Запись тестовых паттернов..."
+
+msgid "Verifying data..."
+msgstr "Проверка данных..."
+
+msgid "Analyzing results..."
+msgstr "Анализ результатов..."
+
+msgid "Writing block {current} of {total}"
+msgstr "Запись блока {current} из {total}"
+
+msgid "Verifying block {current} of {total}"
+msgstr "Проверка блока {current} из {total}"
+
+msgid "Test stopped by user"
+msgstr "Тест остановлен пользователем"
+
+msgid "Scanning chunk {current} of {total}"
+msgstr "Сканирование блока {current} из {total}"
+
+msgid "Scan stopped by user"
+msgstr "Сканирование остановлено пользователем"
+
+msgid "Scan complete"
+msgstr "Сканирование завершено"
+
+msgid "Excellent"
+msgstr "Отлично"
+
+msgid "Good"
+msgstr "Хорошо"
+
+msgid "Average"
+msgstr "Средне"
+
+msgid "Below Average"
+msgstr "Ниже среднего"
+
+msgid "Poor"
+msgstr "Плохо"
+
+msgid "Confirm"
+msgstr "Подтверждение"
+
+msgid "This will ERASE ALL DATA on {drive}. Continue?"
+msgstr "Это УДАЛИТ ВСЕ ДАННЫЕ на {drive}. Продолжить?"
+
+msgid "Please enter a valid capacity in GB"
+msgstr "Введите корректную ёмкость в ГБ"
+
+msgid "This will modify the partition table and ERASE ALL DATA. Continue?"
+msgstr "Это изменит таблицу разделов и УДАЛИТ ВСЕ ДАННЫЕ. Продолжить?"
+
+msgid "Format {drive} as {fs}? This will erase all data."
+msgstr "Форматировать {drive} как {fs}? Это удалит все данные."
+
+msgid "Operation completed successfully"
+msgstr "Операция успешно завершена"
+
+msgid "Operation failed"
+msgstr "Операция не удалась"
+
+msgid "MBR backed up to: {path}"
+msgstr "MBR сохранён в: {path}"
+
+msgid "Failed to backup MBR: {error}"
+msgstr "Не удалось сохранить MBR: {error}"
+
+msgid "CRC Error"
+msgstr "Ошибка CRC"
+
+msgid "Errors detected"
+msgstr "Обнаружены ошибки"
+
+msgid "WARNING: This drive has errors: {error}"
+msgstr "ВНИМАНИЕ: Этот диск имеет ошибки: {error}"
+
+msgid "The test will try to work with it anyway."
+msgstr "Тест попытается работать с ним в любом случае."
+
+msgid "Select a drive to test"
+msgstr "Выберите диск для тестирования"
+
+msgid "Ready to test {drive} ({size})"
+msgstr "Готов к тестированию {drive} ({size})"
+
+msgid "Please select a drive first!"
+msgstr "Сначала выберите диск!"
+
+msgid "Test stopped"
+msgstr "Тест остановлен"
+
+msgid "Test Failed"
+msgstr "Тест не прошёл"
+
+msgid "CRC Error"
+msgstr "Ошибка CRC"
+
+msgid "CRC Error Repair"
+msgstr "Исправление CRC ошибок"
+
+msgid "CRC (Cyclic Redundancy Check) errors indicate data corruption. This tool can help diagnose and repair the drive."
+msgstr "Ошибки CRC (циклическая проверка избыточности) указывают на повреждение данных. Этот инструмент поможет диагностировать и восстановить диск."
+
+msgid "Select a drive to diagnose"
+msgstr "Выберите диск для диагностики"
+
+msgid "Diagnosis"
+msgstr "Диагностика"
+
+msgid "No drive selected"
+msgstr "Диск не выбран"
+
+msgid "Drive"
+msgstr "Диск"
+
+msgid "Repair Options"
+msgstr "Опции восстановления"
+
+msgid "Run CHKDSK (Check Disk)"
+msgstr "Запустить CHKDSK (проверка диска)"
+
+msgid "Fixes file system errors"
+msgstr "Исправляет ошибки файловой системы"
+
+msgid "Full Format (Erases All Data)"
+msgstr "Полное форматирование (удаляет все данные)"
+
+msgid "Complete disk erase and rebuild"
+msgstr "Полная очистка и перестроение диска"
+
+msgid "Low Level Repair (Zero Fill)"
+msgstr "Низкоуровневое восстановление (заполнение нулями)"
+
+msgid "Last resort - writes zeros to all sectors"
+msgstr "Последнее средство - записывает нули во все сектора"
+
+msgid "WARNING: CRC Error detected on {drive}"
+msgstr "ВНИМАНИЕ: Обнаружена ошибка CRC на {drive}"
+
+msgid "Drive {drive} appears healthy"
+msgstr "Диск {drive} выглядит исправным"
+
+msgid "DIAGNOSIS: Drive has CRC errors. This could be caused by:"
+msgstr "ДИАГНОЗ: Диск имеет ошибки CRC. Это может быть вызвано:"
+
+msgid "  - Corrupted file system"
+msgstr "  - Повреждённой файловой системой"
+
+msgid "  - Bad sectors"
+msgstr "  - Плохими секторами"
+
+msgid "  - Fake flash drive (false capacity)"
+msgstr "  - Поддельной флешкой (ложная ёмкость)"
+
+msgid "  - Physical damage"
+msgstr "  - Физическим повреждением"
+
+msgid "STATUS: No CRC errors detected"
+msgstr "СТАТУС: Ошибки CRC не обнаружены"
+
+msgid "Run CHKDSK on {drive}?"
+msgstr "Запустить CHKDSK на {drive}?"
+
+msgid "This may take several minutes."
+msgstr "Это может занять несколько минут."
+
+msgid "Running CHKDSK..."
+msgstr "Запуск CHKDSK..."
+
+msgid "CHKDSK completed"
+msgstr "CHKDSK завершён"
+
+msgid "CHKDSK found errors"
+msgstr "CHKDSK обнаружил ошибки"
+
+msgid "CHKDSK timed out"
+msgstr "CHKDSK превысил время ожидания"
+
+msgid "Running Full Format..."
+msgstr "Выполнение полного форматирования..."
+
+msgid "Format completed successfully"
+msgstr "Форматирование успешно завершено"
+
+msgid "Drive has been formatted. CRC errors should be fixed."
+msgstr "Диск отформатирован. Ошибки CRC должны быть исправлены."
+
+msgid "You may need to reconnect the drive."
+msgstr "Возможно, потребуется переподключить диск."
+
+msgid "Format failed. Try Low Level Repair."
+msgstr "Форматирование не удалось. Попробуйте низкоуровневое восстановление."
+
+msgid "FULL FORMAT will ERASE ALL DATA on {drive}!"
+msgstr "ПОЛНОЕ ФОРМАТИРОВАНИЕ УДАЛИТ ВСЕ ДАННЫЕ на {drive}!"
+
+msgid "This cannot be undone!"
+msgstr "Это нельзя отменить!"
+
+msgid "DANGER"
+msgstr "ОПАСНОСТЬ"
+
+msgid "ZERO FILL will COMPLETELY DESTROY ALL DATA on {drive}!"
+msgstr "ЗАПОЛНЕНИЕ НУЛЯМИ ПОЛНОСТЬЮ УНИЧТОЖИТ ВСЕ ДАННЫЕ на {drive}!"
+
+msgid "This writes zeros to every sector."
+msgstr "Это записывает нули в каждый сектор."
+
+msgid "ONLY use this as last resort!"
+msgstr "Используйте ТОЛЬКО как последнее средство!"
+
+msgid "Are you REALLY sure?"
+msgstr "Вы ДЕЙСТВИТЕЛЬНО уверены?"
+
+msgid "Zero filling drive..."
+msgstr "Заполнение диска нулями..."
+
+msgid "Zero filling: {done} / {total}"
+msgstr "Заполнение нулями: {done} / {total}"
+
+msgid "Zero fill completed"
+msgstr "Заполнение нулями завершено"
+
+msgid "Drive has been zero-filled."
+msgstr "Диск заполнен нулями."
+
+msgid "Now format the drive in Windows Explorer."
+msgstr "Теперь отформатируйте диск в Проводнике Windows."
+
+msgid "Right-click the drive -> Format"
+msgstr "Правый клик на диске -> Форматировать"
+
+msgid "Zero fill failed. The drive may be physically damaged."
+msgstr "Заполнение нулями не удалось. Диск может быть физически повреждён."
+
+msgid "SD Card Tools"
+msgstr "Инструменты SD карт"
+
+msgid "For fake SD cards: create partition with real capacity only"
+msgstr "Для поддельных SD карт: создать раздел только на реальный объём"
+
+msgid "Lock Real Capacity"
+msgstr "Зафиксировать реальный объём"
+
+msgid "Lock Capacity"
+msgstr "Зафиксировать объём"
+
+msgid "This will:\n1. ERASE ALL DATA on {drive}\n2. Create partition of {size} GB only\n\nThe fake sectors will be inaccessible.\nThis helps prevent data corruption.\n\nContinue?"
+msgstr "Это:\n1. УДАЛИТ ВСЕ ДАННЫЕ на {drive}\n2. Создаст раздел только на {size} ГБ\n\nПоддельные сектора будут недоступны.\nЭто поможет предотвратить повреждение данных.\n\nПродолжить?"
+
+msgid "Capacity locked!"
+msgstr "Объём зафиксирован!"
+
+msgid "SD card locked to real capacity!\n\n{message}\n\nThe fake sectors are now inaccessible.\nYour data will be safe from corruption."
+msgstr "SD карта зафиксирована на реальный объём!\n\n{message}\n\nПоддельные сектора теперь недоступны.\nВаши данные будут защищены от повреждения."
+
+msgid "Lock failed"
+msgstr "Ошибка фиксации"
+
+msgid "Firmware Flash"
+msgstr "Прошивка контроллера"
+
+msgid "Reprogram flash controller with correct capacity"
+msgstr "Перепрошить контроллер с правильным объёмом"
+
+msgid "Flash Firmware"
+msgstr "Прошить"
+
+msgid "MPTool Downloads"
+msgstr "Скачать MPTool"
+
+msgid "Download {tool} ({size} MB)?"
+msgstr "Скачать {tool} ({size} МБ)?"
+
+msgid "Downloading..."
+msgstr "Скачивание..."
+
+msgid "Download complete!"
+msgstr "Скачивание завершено!"
+
+msgid "Download failed"
+msgstr "Ошибка скачивания"
+
+msgid "{tool} is already downloaded.\n\nRun it now?"
+msgstr "{tool} уже скачан.\n\nЗапустить сейчас?"

@@ -1,0 +1,30 @@
+app:
+  name: "Magna Carta Hiena"
+  version: "1.0.0"
+  author: "Magna Carta Hiena Team"
+  
+ui:
+  theme: "dark"
+  language: "en"
+  window_size: [1200, 800]
+  remember_window_state: true
+  
+testing:
+  block_size_mb: 1
+  write_pattern: "random"
+  verify_after_write: true
+  quick_test_percentage: 10
+  
+benchmark:
+  sequential_block_size_kb: 1024
+  random_block_size_kb: 4
+  iterations: 5
+  
+logging:
+  level: "INFO"
+  max_file_size_mb: 10
+  backup_count: 5
+  
+export:
+  default_format: "html"
+  include_charts: true
