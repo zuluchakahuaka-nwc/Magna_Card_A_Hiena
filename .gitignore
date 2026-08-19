@@ -72,3 +72,7 @@ README_GITHUB.md
 *.exe
 MagnaCartaHiena/build/
 MagnaCartaHiena/dist/
+
+# Local-only (never push to GitHub)
+/AGENTS.md
+/TODO.md
